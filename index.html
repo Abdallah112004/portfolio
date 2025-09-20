@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdallah</title>
+
+    <!-- ================== Google Fonts ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- ================== Bootstrap ================== -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- ================== Font Awesome (Icons) ================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- ================== AOS Animation Library ================== -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <!-- ================== Custom CSS ================== -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- ========================================================== -->
+    <!-- Floating Action Button (Social Media Quick Access)          -->
+    <!-- ========================================================== -->
+    <div class="fab-container">
+        <button class="fab-btn" id="fabToggle" aria-label="Open social media menu">
+            <i class="fas fa-plus"></i>
+        </button>
+
+        <!-- ========= Social Media Links ========= -->
+        <div class="fab-icons">
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/share/175z2BZNgE/" target="_blank" rel="noopener noreferrer"
+                aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+                <span class="fab-label">Facebook</span>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/abdallah-abdallaty-13631a32b" target="_blank" rel="noopener noreferrer"
+                aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+                <span class="fab-label">LinkedIn</span>
+            </a>
+            <!-- GitHub -->
+            <a href="https://github.com/Abdallah112004" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+                <span class="fab-label">GitHub</span>
+            </a>
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/abdallah_abdallaty_1" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+                <span class="fab-label">Instagram</span>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/201030504308" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+                <span class="fab-label">WhatsApp</span>
+            </a>
+            <!-- Telegram -->
+            <a href="https://t.me/abdallahabdallaty" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                <i class="fab fa-telegram-plane"></i>
+                <span class="fab-label">Telegram</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ========================================================== -->
+    <!-- Navbar (Desktop + Mobile Offcanvas Menu)                    -->
+    <!-- ========================================================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar shadow-sm">
+        <div class="container">
+            <!-- ===== Brand ===== -->
+            <a class="navbar-brand d-flex align-items-center" href="#home">Abdallah</a>
+
+            <!-- ===== Toggler (Mobile Menu Button) ===== -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileMenu" aria-label="Open mobile menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- ===== Desktop Navbar ===== -->
+            <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="#home"><i class="fas fa-house me-1"></i> Home</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#about"><i class="fas fa-user me-1"></i> About</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#skills"><i class="fas fa-code me-1"></i> Skills</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#projects"><i class="fas fa-briefcase me-1"></i>
+                            Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact"><i class="fas fa-envelope me-1"></i>
+                            Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <!-- Dark Mode Button -->
+                        <button id="modeToggle" class="btn btn-outline-light btn-sm px-3" aria-label="Toggle dark mode">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= Mobile Offcanvas Menu ================= -->
+    <div class="offcanvas offcanvas-start bg-dark text-white custom-offcanvas d-lg-none" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Menu</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close menu"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav text-start gap-3">
+                <li class="nav-item"><a class="nav-link text-white" href="#home"><i class="fas fa-house me-2"></i>
+                        Home</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#about"><i class="fas fa-user me-2"></i>
+                        About</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#skills"><i class="fas fa-code me-2"></i>
+                        Skills</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#projects"><i
+                            class="fas fa-briefcase me-2"></i> Projects</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#contact"><i class="fas fa-envelope me-2"></i>
+                        Contact</a></li>
+                <li class="nav-item">
+                    <!-- Dark Mode Toggle (Mobile) -->
+                    <button id="modeToggleMobile" class="btn btn-outline-light w-100" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i> Dark Mode
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ========================================================== -->
+    <!-- Hero Section (Introduction + Profile Image)                 -->
+    <!-- ========================================================== -->
+    <header id="home" class="hero-section text-white d-flex align-items-center">
+        <div class="container text-center" data-aos="fade-up">
+            <div class="row align-items-center">
+                <!-- ===== Text Content ===== -->
+                <div class="col-lg-7 text-lg-start text-center">
+                    <h1 class="display-3 fw-bold">
+                        Hi, I’m <span class="text-primary">Abdallah</span>
+                    </h1>
+                    <p class="lead"><span id="typing"></span></p>
+                    <a href="assets/cv.pdf" class="btn btn-primary m-2" download>Download CV</a>
+                    <a href="#contact" class="btn btn-outline-light m-2">Hire Me</a>
+                </div>
+
+                <!-- ===== Profile Image ===== -->
+                <div class="col-lg-5 text-center mt-4 mt-lg-0">
+                    <div class="profile-img-container" data-aos="zoom-in">
+                        <img src="./images/صورة واتساب بتاريخ 1446-10-30 في 01.29.35_c92980d3.jpg" alt="Abdallah"
+                            class="profile-img" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================================== -->
+    <!-- About Section                                               -->
+    <!-- ========================================================== -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container" data-aos="fade-up">
+            <div class="row align-items-center">
+    
+                <!-- صورة شخصية / أيقونة -->
+                <div class="col-md-4 text-center mb-4 mb-md-0">
+                    <img src="assets/images/profile.jpg" alt="Profile Photo" class="img-fluid rounded-circle shadow-sm"
+                        style="max-width: 220px;">
+                </div>
+    
+                <!-- نص التعريف -->
+                <div class="col-md-8 text-center text-md-start">
+                    <h2 class="mb-3">About Me</h2>
+                    <p class="lead">
+                        I am a <strong>Computer Science & Artificial Intelligence</strong> student
+                        at the Faculty of Computers and AI, specializing in <strong>Information Technology</strong>.
+                        Currently in my <strong>third year</strong>, with a strong passion for software development
+                        and modern web technologies.
+                    </p>
+                    <p>
+                        As a <strong>MEAN Stack Developer</strong>, I build full-stack applications
+                        using <strong>MongoDB, Express.js, Angular, and Node.js</strong>.
+                        I focus on creating responsive, scalable, and user-friendly solutions
+                        with a keen eye for performance and clean code.
+                    </p>
+                    <p>
+                        Beyond coding, I’m passionate about problem-solving, teamwork, and continuous learning
+                        to stay updated with the latest industry trends and technologies.
+                    </p>
+    
+                    <!-- زرار تحميل CV -->
+                    <a href="assets/cv.pdf" class="btn btn-primary mt-3" target="_blank">
+                        <i class="bi bi-download me-2"></i> Download CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<!-- ========================================================== -->
+<!-- Skills Section                                              -->
+<!-- ========================================================== -->
+<section id="skills" class="skills-section py-5">
+    <div class="container">
+        <h2 class="text-center">My Skills</h2>
+        <div class="row g-4 text-center justify-content-center">
+
+            <!-- Frontend Column 1 -->
+            <div class="col-lg-2 col-md-4 col-sm-6">
+                <h4 class="section-title">Frontend</h4>
+                <div class="skill-card"><i class="fab fa-html5 text-danger"></i>
+                    <h6>HTML5</h6>
+                </div>
+                <div class="skill-card"><i class="fab fa-css3-alt text-primary"></i>
+                    <h6>CSS3</h6>
+                </div>
+            </div>
+
+            <!-- Frontend Column 2 -->
+            <div class="col-lg-2 col-md-4 col-sm-6">
+                <h4 class="section-title invisible">Frontend</h4>
+                <div class="skill-card"><i class="fab fa-js-square text-warning"></i>
+                    <h6>JavaScript</h6>
+                </div>
+                <div class="skill-card"><i class="fas fa-code text-info"></i>
+                    <h6>TypeScript</h6>
+                </div>
+            </div>
+
+            <!-- Frontend Column 3 -->
+            <div class="col-lg-2 col-md-4 col-sm-6">
+                <h4 class="section-title invisible">Frontend</h4>
+                <div class="skill-card"><i class="fab fa-bootstrap text-purple"></i>
+                    <h6>Bootstrap</h6>
+                </div>
+                <div class="skill-card"><i class="fab fa-angular text-danger"></i>
+                    <h6>Angular</h6>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="col-lg-2 col-md-4 col-sm-6">
+                <h4 class="section-title">Backend</h4>
+                <div class="skill-card"><i class="fab fa-node text-success"></i>
+                    <h6>Node.js</h6>
+                </div>
+                <div class="skill-card"><i class="fas fa-server text-secondary"></i>
+                    <h6>Express.js</h6>
+                </div>
+            </div>
+
+            <!-- Database -->
+            <div class="col-lg-2 col-md-4 col-sm-6">
+                <h4 class="section-title">Database</h4>
+                <div class="skill-card"><i class="fas fa-database text-success"></i>
+                    <h6>MongoDB</h6>
+                </div>
+                <div class="skill-card"><i class="fas fa-database text-sql"></i>
+                    <h6>SQL Server</h6>
+                </div>
+
+            </div>
+
+            <!-- Tools -->
+            <div class="col-lg-2 col-md-4 col-sm-6">
+                <h4 class="section-title">Tools</h4>
+                <div class="skill-card"><i class="fab fa-git-alt text-orange"></i>
+                    <h6>Git & GitHub</h6>
+                </div>
+                <div class="skill-card"><i class="fas fa-vial text-pink"></i>
+                    <h6>Postman</h6>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- ========================================================== -->
+    <!-- Projects Section                                            -->
+    <!-- ========================================================== -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4" data-aos="zoom-in">Projects</h2>
+            <div class="row g-4">
+                <!-- ===== Project Card Example ===== -->
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="card shadow-sm project-card">
+                        <img src="./images/1.jpg" class="card-img-top"
+                            alt="Project 1" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">E-commerce Website</h5>
+                            <p class="card-text">Built with HTML + CSS + JavaScript</p>
+                            <a href="#" class="btn btn-primary">Live Demo</a>
+                            <a href="#" class="btn btn-outline-dark">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="card shadow-sm project-card">
+                        <img src="./images/2.jpg" class="card-img-top"
+                            alt="Project 1" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">E-commerce Website</h5>
+                            <p class="card-text">Built with HTML + CSS + JavaScript</p>
+                            <a href="#" class="btn btn-primary">Live Demo</a>
+                            <a href="#" class="btn btn-outline-dark">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="card shadow-sm project-card">
+                        <img src="./images/3.jpg" class="card-img-top"
+                            alt="Project 1" />
+                        <div class="card-body text-center">
+                            <h5 class="card-title">E-commerce Website</h5>
+                            <p class="card-text">Built with Angular + Node.js</p>
+                            <a href="#" class="btn btn-primary">Live Demo</a>
+                            <a href="#" class="btn btn-outline-dark">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- ==== More projects can be added here ==== -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- Contact Section (المحسنة)                                  -->
+    <!-- ========================================================== -->
+    <section id="contact" class="contact-section text-white py-5">
+        <div class="container contact-container" data-aos="fade-up">
+            <h2 class="text-center mb-5">Get In Touch</h2>
+    
+            <div class="row mb-5">
+                <!-- معلومات الاتصال -->
+                <div class="col-md-4 mb-4" data-aos="fade-right">
+                    <div class="contact-info-card text-center h-100">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h5>Email</h5>
+                        <p><a href="mailto:abdallah@example.com" class="text-white">abdallahabdallaty1@gmail.com</a></p>
+                    </div>
+                </div>
+    
+                <div class="col-md-4 mb-4" data-aos="fade-up">
+                    <div class="contact-info-card text-center h-100">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h5>Phone</h5>
+                        <p>+20 103 050 4308</p>
+                    </div>
+                </div>
+    
+                <div class="col-md-4 mb-4" data-aos="fade-left">
+                    <div class="contact-info-card text-center h-100">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h5>Location</h5>
+                        <p>Qena</p>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="row">
+                <!-- نموذج الاتصال -->
+                <div class="col-lg-8 mx-auto">
+                    <form class="contact-form" id="contactForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Subject">
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-send">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+    
+            <!-- وسائل التواصل الاجتماعي -->
+            <div class="text-center mt-5">
+                <h5 class="mb-3">Follow Me</h5>
+                <div class="social-contact">
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/share/175z2BZNgE/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span class="fab-label">Facebook</span>
+                    </a>
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/abdallah-abdallaty-13631a32b" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span class="fab-label">LinkedIn</span>
+                    </a>
+                    <!-- GitHub -->
+                    <a href="https://github.com/Abdallah112004" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                        <span class="fab-label">GitHub</span>
+                    </a>
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/abdallah_abdallaty_1" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span class="fab-label">Instagram</span>
+                    </a>
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/201030504308" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span class="fab-label">WhatsApp</span>
+                    </a>
+                    <!-- Telegram -->
+                    <a href="https://t.me/abdallahabdallaty" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                        <i class="fab fa-telegram-plane"></i>
+                        <span class="fab-label">Telegram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- ========================================================== -->
+    <!-- Scripts (Bootstrap + AOS + Custom JS)                       -->
+    <!-- ========================================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
